@@ -46,7 +46,6 @@ export default function StressMe({ howManyInput, setRun }) {
     setData({
       configArray: myArray,
       isAsync: true,
-      i18n: false,
     });
   }, []);
 
@@ -58,7 +57,7 @@ export default function StressMe({ howManyInput, setRun }) {
 
   const keys = fields ? Object.keys(fields) : [];
 
-  let msg = "no dog here";
+  let msg = "no dogs yet";
 
   for (const key of keys) {
     if (fields[key].returns.onChange === "woof") {

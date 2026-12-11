@@ -1,184 +1,185 @@
-.counter {
-  font-size: 16px;
-  padding: 5px 10px;
+.menu {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 50px;
+  background-color: #303030;
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+}
+
+.menu button {
+  background-color: white;
+  color: crimson;
+  text-transform: uppercase;
+  font-weight: bold;
+  border: none;
   border-radius: 5px;
-  color: var(--accent);
-  background: var(--accent-bg);
-  border: 2px solid transparent;
-  transition: border-color 0.3s;
-  margin-bottom: 24px;
-
-  &:hover {
-    border-color: var(--accent-border);
-  }
-  &:focus-visible {
-    outline: 2px solid var(--accent);
-    outline-offset: 2px;
-  }
+  padding: 2px 10px;
 }
 
-.hero {
-  position: relative;
-
-  .base,
-  .framework,
-  .vite {
-    inset-inline: 0;
-    margin: 0 auto;
-  }
-
-  .base {
-    width: 170px;
-    position: relative;
-    z-index: 0;
-  }
-
-  .framework,
-  .vite {
-    position: absolute;
-  }
-
-  .framework {
-    z-index: 1;
-    top: 34px;
-    height: 28px;
-    transform: perspective(2000px) rotateZ(300deg) rotateX(44deg) rotateY(39deg)
-      scale(1.4);
-  }
-
-  .vite {
-    z-index: 0;
-    top: 107px;
-    height: 26px;
-    width: auto;
-    transform: perspective(2000px) rotateZ(300deg) rotateX(40deg) rotateY(39deg)
-      scale(0.8);
-  }
+main {
+  margin-top: 50px;
 }
 
-#center {
+.control {
+  position: absolute;
+  left: 0;
+  top: 50px;
+  width: 96%;
+  background-color: ghostwhite;
+  height: 240px;
+  display: flex;
+  padding: 25px 2%;
+  flex-direction: column;
+  border-bottom: 1px solid #303030;
+}
+
+.controlText {
+  margin: 0;
+  line-height: 1.8em;
+}
+
+.dog {
+  color: crimson;
+}
+
+.inspect {
+  width: fit-content;
+  padding: 3px 15px;
+  margin-top: 20px;
+}
+
+.control label {
+  text-transform: uppercase;
+  font-weight: bold;
+  margin-top: 20px;
+}
+
+.control input {
+  width: 80%;
+  margin: 20px 0;
+}
+
+.stressBtnContainer {
+  display: flex;
+  gap: 25px;
+}
+
+.stressBtn {
+  width: fit-content;
+  text-transform: uppercase;
+  font-weight: bold;
+  padding: 5px 25px;
+  background-color: #303030;
+  color: white;
+  margin-top: 15px;
+  border: 1px solid black;
+  border-radius: 5px;
+  display: inline-block;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.stressTestContainer {
+  margin-top: 75px;
+}
+
+.stressForm {
+  display: flex;
+  gap: 2vh;
+  flex-wrap: wrap;
+  padding-bottom: 100px;
+}
+
+.stressInputContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 2vh;
+  width: fit-content;
+  padding: 25px;
+  background-color: #303030;
+  color: white;
+  font-weight: bold;
+  border-radius: 5px;
+}
+
+.stressMsg {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  background-color: crimson;
+  color: white;
+  border: 0;
+  text-transform: uppercase;
+  font-weight: bold;
+  font-size: 16px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 50px;
+  width: 100%;
+}
+
+.stressMsg button {
+  margin-left: 25px;
+}
+
+.pseudoForm {
+  width: 80%;
+  margin: 75px 0 0 10%;
   display: flex;
   flex-direction: column;
   gap: 25px;
-  place-content: center;
-  place-items: center;
-  flex-grow: 1;
-
-  @media (max-width: 1024px) {
-    padding: 32px 20px 24px;
-    gap: 18px;
-  }
 }
 
-#next-steps {
+.errorsSelect {
+  background-color: dimgray;
+  margin-top: 75px;
+  padding: 25px 2%;
+  width: 96%;
   display: flex;
-  border-top: 1px solid var(--border);
-  text-align: left;
-
-  & > div {
-    flex: 1 1 0;
-    padding: 32px;
-    @media (max-width: 1024px) {
-      padding: 24px 20px;
-    }
-  }
-
-  .icon {
-    margin-bottom: 16px;
-    width: 22px;
-    height: 22px;
-  }
-
-  @media (max-width: 1024px) {
-    flex-direction: column;
-    text-align: center;
-  }
+  flex-wrap: wrap;
+  gap: 25px;
+  margin-bottom: 25px;
 }
 
-#docs {
-  border-right: 1px solid var(--border);
-
-  @media (max-width: 1024px) {
-    border-right: none;
-    border-bottom: 1px solid var(--border);
-  }
-}
-
-#next-steps ul {
-  list-style: none;
-  padding: 0;
-  display: flex;
-  gap: 8px;
-  margin: 32px 0 0;
-
-  .logo {
-    height: 18px;
-  }
-
-  a {
-    color: var(--text-h);
-    font-size: 16px;
-    border-radius: 6px;
-    background: var(--social-bg);
-    display: flex;
-    padding: 6px 12px;
-    align-items: center;
-    gap: 8px;
-    text-decoration: none;
-    transition: box-shadow 0.3s;
-
-    &:hover {
-      box-shadow: var(--shadow);
-    }
-    .button-icon {
-      height: 18px;
-      width: 18px;
-    }
-  }
-
-  @media (max-width: 1024px) {
-    margin-top: 20px;
-    flex-wrap: wrap;
-    justify-content: center;
-
-    li {
-      flex: 1 1 calc(50% - 8px);
-    }
-
-    a {
-      width: 100%;
-      justify-content: center;
-      box-sizing: border-box;
-    }
-  }
-}
-
-#spacer {
-  height: 88px;
-  border-top: 1px solid var(--border);
-  @media (max-width: 1024px) {
-    height: 48px;
-  }
-}
-
-.ticks {
-  position: relative;
+.errorsSelect h2 {
+  color: white;
   width: 100%;
+  margin: 0;
+}
 
-  &::before,
-  &::after {
-    content: '';
-    position: absolute;
-    top: -4.5px;
-    border: 5px solid transparent;
-  }
+pre {
+  background-color: aliceblue;
+  border: 1px solid black;
+  border-radius: 5px;
+  padding: 25px;
+  width: fit-content;
+}
 
-  &::before {
-    left: 0;
-    border-left-color: var(--border);
-  }
-  &::after {
-    right: 0;
-    border-right-color: var(--border);
-  }
+.errorBtn {
+  background-color: white;
+  color: crimson;
+  font-weight: bold;
+  text-transform: uppercase;
+  border: 1px solid black;
+  border-radius: 5px;
+  padding: 2px 10px;
+}
+
+.active {
+  background-color: crimson !important;
+  color: white !important;
+  font-weight: bold;
+  text-transform: uppercase;
+  border: 1px solid black;
+  border-radius: 5px;
+  padding: 2px 10px;
+}
+
+button {
+  cursor: pointer;
 }

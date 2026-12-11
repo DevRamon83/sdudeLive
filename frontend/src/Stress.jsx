@@ -37,7 +37,7 @@ export default function Stress() {
           />
           <div className="stressBtnContainer">
             <a
-              href="https://github.com"
+              href="https://github.com/DevRamon83/sdudeLive/blob/main/frontend/src/StressMe.jsx"
               target="_blank"
               rel="noopener noreferrer"
               className="stressBtn"
