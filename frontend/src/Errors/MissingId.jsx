@@ -7,7 +7,6 @@ import {
 import { missingId } from "../errorObjects";
 
 export default function MissingId({ reset }) {
-  console.log("ciao");
   const array = missingId;
   const config = { configArray: array };
   const { fields } = useRamonForm(config);

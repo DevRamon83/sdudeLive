@@ -10,7 +10,6 @@ export default function IdCollision({ reset }) {
   const array = idCollision;
   const config = { configArray: array };
   const { fields } = useRamonForm(config);
-  console.log(fields);
 
   return (
     <>
