@@ -17,7 +17,7 @@ export default function StressMe({ howManyInput, setRun }) {
 
   const onRenderCallback = (id, phase, actualDuration) => {
     console.log(
-      `Componente: ${id} | Fase: ${phase} | Durata effettiva: ${actualDuration.toFixed(2)}ms`,
+      `Component: ${id} | Phase: ${phase} | Actual duration: ${actualDuration.toFixed(2)}ms`,
     );
   };
 
