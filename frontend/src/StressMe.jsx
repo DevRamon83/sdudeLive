@@ -3,9 +3,11 @@ import { TextInput, useRamonForm } from "ramon-form-sdude";
 
 export default function StressMe({ howManyInput, setRun }) {
   const formRef = useRef();
+  const [msg, setMsg] = useState("no dogs yet");
 
-  const userValidator = (value) => {
+  const userValidator = (value, id) => {
     if (value.toLowerCase() === "dog") {
+      setMsg(`animal ${id.replace("animal", "")} says woof woof`);
       return "woof";
     }
   };
@@ -54,16 +56,6 @@ export default function StressMe({ howManyInput, setRun }) {
   const handler = () => {
     setRun(false);
   };
-
-  const keys = fields ? Object.keys(fields) : [];
-
-  let msg = "no dogs yet";
-
-  for (const key of keys) {
-    if (fields[key].returns.onChange === "woof") {
-      msg = `animal ${key.replace("animal", "")} says woof woof`;
-    }
-  }
 
   return (
     <div className="stressTestContainer">
